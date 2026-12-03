@@ -15,6 +15,7 @@ Know of an awesome list that is not here? Make a PR and add it in!
 - [Machine Learning Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials)
 - [Awesome ML for Finance](https://github.com/monopayments/Awesome-ML-in-Finance)**[Not longer updated]**
 - [Applied ML](https://github.com/eugeneyan/applied-ml)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 
 ## Awesome Time Series
 
